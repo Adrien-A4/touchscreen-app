@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Touchscreen & Roblox Controller</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="window">
+      <div class="titlebar">
+        <div class="window-controls">
+          <button class="control-btn close-btn" id="closeBtn" title="Close">
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path
+                d="M3.5 3.5l5 5M8.5 3.5l-5 5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+          </button>
+          <button class="control-btn min-btn" id="minBtn" title="Minimize">
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path
+                d="M2 6h8"
+                stroke="currentColor"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+          </button>
+          <button class="control-btn max-btn" id="maxBtn" title="Maximize">
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path d="M2 3h3v3H2zM7 6h3v3H7z" fill="currentColor" />
+            </svg>
+          </button>
+        </div>
+        <div class="title">Touchscreen & Roblox Manager</div>
+      </div>
+
+      <div class="content">
+        <button class="btn btn-default" id="disableBtn">
+          <span class="btn-text">Disable Touchscreen</span>
+          <div class="btn-loader"></div>
+        </button>
+
+        <button class="btn btn-default" id="enableBtn">
+          <span class="btn-text">Enable Touchscreen</span>
+          <div class="btn-loader"></div>
+        </button>
+
+        <button class="btn btn-primary" id="launchBtn">
+          <span class="btn-text">Launch Roblox (Disable → Re-enable)</span>
+          <div class="btn-loader"></div>
+        </button>
+      </div>
+
+      <div class="status-area">
+        <div class="loading-ring" id="loadingRing">
+          <div class="spinner"></div>
+        </div>
+        <div class="status-text" id="statusText">Ready.</div>
+      </div>
+    </div>
+
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <h2 class="modal-title" id="modalTitle">Modal Title</h2>
+        <p class="modal-desc" id="modalDesc">Modal description goes here.</p>
+        <div class="modal-buttons">
+          <button class="btn btn-default" id="modalConfirm">Confirm</button>
+          <button class="btn btn-default" id="modalCancel">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
